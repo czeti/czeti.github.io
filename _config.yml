@@ -47,7 +47,7 @@ social:
 
 # Site Verification Settings
 webmaster_verifications:
-  google: # fill in your Google verification code
+  google: NibdvV6h5-1ljMCgU2phxBm7CnaMl3KiP7-XsCxIF2E # Google Search Console, URL-prefix property
   bing: # fill in your Bing verification code
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code
